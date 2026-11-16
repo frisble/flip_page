@@ -1,6 +1,6 @@
 import 'package:flip_page/flip_page.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Counts how many times each page id is mounted, so tests can assert a page's
 /// State survives a flip instead of remounting (which is what caused the

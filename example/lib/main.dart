@@ -1,5 +1,5 @@
 import 'package:flip_page/flip_page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(const FlipPageExampleApp());
 
@@ -102,9 +102,9 @@ class _DemoPageState extends State<_DemoPage> {
             const SizedBox(height: 24),
             ElevatedButton(
               onPressed: () {
-                ScaffoldMessenger.of(context).showSnackBar(
-                  const SnackBar(content: Text('Button tapped!')),
-                );
+                ScaffoldMessenger.of(
+                  context,
+                ).showSnackBar(const SnackBar(content: Text('Button tapped!')));
               },
               child: const Text('Tap me'),
             ),
@@ -130,7 +130,10 @@ class _DemoPageState extends State<_DemoPage> {
             child: ListView.builder(
               itemCount: 30,
               itemBuilder: (context, i) => ListTile(
-                title: Text('Row $i', style: const TextStyle(color: Colors.white70)),
+                title: Text(
+                  'Row $i',
+                  style: const TextStyle(color: Colors.white70),
+                ),
               ),
             ),
           ),
